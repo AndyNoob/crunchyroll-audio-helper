@@ -252,7 +252,7 @@ var _ = (function(exports) {
 		label.id = "audioExtOffsetInputLabel";
 		label.htmlFor = "audioExtOffsetInput";
 		label.className = "kat:text-sm kat:text-white";
-		label.textContent = `Audio Offset (-15 ↔ 15 seconds)`;
+		label.textContent = `Audio Offset (-30 ↔ 30 seconds)`;
 		const input = document.querySelector("#audioExtOffsetInput") || inputContainer.appendChild(document.createElement("input"));
 		input.id = "audioExtOffsetInput";
 		input.type = "text";
@@ -443,7 +443,7 @@ var _ = (function(exports) {
 	var w = window;
 	var version = "0.4.0";
 	var isShaka = false;
-	var MAX_OFFSET = 15;
+	var MAX_OFFSET = 30;
 	var CHUNK_NAME_BITMOVIN = "webpackChunkbitmovin_player";
 	var CHUNK_NAME_SHAKA = "webpackChunk_N_E";
 	w["__audioExtFind"] = findModuleWithKeywords;
@@ -583,7 +583,7 @@ var _ = (function(exports) {
 	}
 	w.__audioExtSetOffset = async (offset, force = false) => {
 		if (isNaN(offset)) offset = 0;
-		offset = Math.max(-15, Math.min(15, offset));
+		offset = Math.max(-30, Math.min(30, offset));
 		if (!force && w.__audioExtOffset === offset) return;
 		w.__audioExtOffset = offset;
 		if (isShaka) {

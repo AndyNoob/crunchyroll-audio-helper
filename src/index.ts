@@ -23,7 +23,7 @@ const version = __VERSION__;
 // determined once the player module is found; chunks don't exist yet at document_start
 let isShaka = false;
 
-export const MAX_OFFSET = 15;
+export const MAX_OFFSET = 30;
 
 const CHUNK_NAME_BITMOVIN = "webpackChunkbitmovin_player";
 const CHUNK_NAME_SHAKA = "webpackChunk_N_E";
